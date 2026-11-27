@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phineas77.github.io/kotor-audio-guide/sitemap.xml
